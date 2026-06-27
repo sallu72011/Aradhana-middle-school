@@ -1,0 +1,8 @@
+{
+  "name": "Aradhana Middle School Chartoriya",
+  "description": "Official website for Aradhana Middle School, Chartoriya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "entities": {
+    "Admission": {
+      "title": "Admission",
+      "description": "Student admission records",
+      "type": "object",
+      "properties": {
+        "studentName": { "type": "string" },
+        "studentClass": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "admissions": {
+      "schema": "Admission",
+      "description": "Admissions collection"
+    }
+  }
+}
